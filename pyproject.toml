@@ -41,6 +41,12 @@ build-backend = "hatchling.build"
 [tool.ruff]
 line-length = 99
 
+[tool.ruff.lint]
+# Pin the pre-0.16 default rule set (59 rules). Ruff 0.16+ enables 413 rules
+# by default; opt in to more rules explicitly instead of inheriting them
+# from a nixpkgs bump.
+select = ["E4", "E7", "E9", "F"]
+
 [tool.isort]
 profile = "black"
 
