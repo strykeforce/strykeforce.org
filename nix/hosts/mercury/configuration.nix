@@ -67,7 +67,7 @@
   networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 22 ];
 
   services.fail2ban = {
-    enable = true;
+    enable = false;
     maxretry = 3;
     bantime = "1h";
     bantime-increment.enable = true;
