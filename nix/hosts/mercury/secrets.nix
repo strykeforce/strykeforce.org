@@ -14,4 +14,8 @@ in
     jeff
     mercury
   ];
+  "tailscale_authkey.age".publicKeys = [
+    jeff
+    mercury
+  ];
 }
