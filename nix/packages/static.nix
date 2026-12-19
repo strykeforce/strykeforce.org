@@ -12,7 +12,7 @@ let
   djangoStaticDeps = pkgs.buildNpmPackage {
     name = "django-static-deps";
     src = ../../.;
-    npmDepsHash = "sha256-0wdmEQzzFTEH3OAIEWiebTlC51TZUpJ7ghYCTVQfp0I=";
+    npmDepsHash = "sha256-Zi0472y7c+B0GVzWyKnBnX7H9phINLDlQL6MOVhL2F4=";
     dontNpmBuild = true;
 
     patchPhase = ''
