@@ -222,9 +222,10 @@
                     </a>
 
                     {# Students #}
+                    {% comment %}
                     <a href="{% slugurl "frc-students" %}"
                        class="-m-3 flex items-start rounded-lg p-3 hover:bg-gray-50">
-                      {# Heroicon name: outline/rocket-launch #}
+                      <!-- Heroicon name: outline/rocket-launch -->
                       <svg xmlns="http://www.w3.org/2000/svg"
                            fill="none"
                            viewBox="0 0 24 24"
@@ -240,6 +241,7 @@
                         <p class="mt-1 text-sm text-gray-500">Meet the FRC high-school students on our team.</p>
                       </div>
                     </a>
+                    {% endcomment %}
 
                     {# Mentors #}
                     <a href="{% slugurl "mentors" %}"
@@ -559,6 +561,7 @@
                   <span class="ml-3 text-base font-medium text-gray-900">Events</span>
                 </a>
 
+                {% comment %}
                 <a href="{% slugurl "frc-students" %}"
                    class="-m-3 flex items-center rounded-md p-3 hover:bg-gray-50">
                   <!-- Heroicon name: outline/shield-check -->
@@ -573,6 +576,7 @@
                   </svg>
                   <span class="ml-3 text-base font-medium text-gray-900">FRC Students</span>
                 </a>
+                {% endcomment %}
 
                 <a href="{% slugurl "mentors" %}"
                    class="-m-3 flex items-center rounded-md p-3 hover:bg-gray-50">
